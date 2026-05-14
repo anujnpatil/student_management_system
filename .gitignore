@@ -1,0 +1,22 @@
+# Build artifacts
+*.exe
+*.obj
+*.o
+*.out
+*.pch
+*.ilk
+*.pdb
+
+# Visual Studio / VS Code
+.vscode/
+*.vcxproj*
+*.sln
+*.user
+*.opensdf
+*.sdf
+
+# Generated student data
+student.txt
+
+# Misc
+*.log
