@@ -66,7 +66,7 @@ public:
 
     void save() {
 
-        ofstream file("student.txt");
+        ofstream file("student.txt", std::ios::app);
 
         file << rollNo << " "
              << name << " "
@@ -94,7 +94,6 @@ public:
         int rollno;
         string name;
         float s1,s2,s3,avg;
-        char grade;
 
         bool found=false;
 
